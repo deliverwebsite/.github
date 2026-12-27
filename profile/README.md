@@ -33,6 +33,6 @@ Live in 7 days. **→ [deliverwebsite.com](https://deliverwebsite.com)**
 
 <div align="center">
 
-Follow along: [Instagram](https://www.instagram.com/poojadeliverwebsite/) · [X](https://x.com/poojadeliver) · [YouTube](https://www.youtube.com/@poojadeliverwebsite) · [Medium](https://deliverwebsite.medium.com) · [dev.to](https://dev.to/deliverwebsite) · [Pinterest](https://in.pinterest.com/poojadeliverwebsite/) · [Hashnode](https://deliverui.hashnode.dev) · [Bluesky](https://bsky.app/profile/deliverwebsite.bsky.social) · [CodePen](https://codepen.io/deliverwebsite)
+Follow along: [Instagram](https://www.instagram.com/poojadeliverwebsite/) · [X](https://x.com/poojadeliver) · [YouTube](https://www.youtube.com/@poojadeliverwebsite) · [Medium](https://deliverwebsite.medium.com) · [Substack](https://substack.com/@deliverwebsite) · [dev.to](https://dev.to/deliverwebsite) · [Pinterest](https://in.pinterest.com/poojadeliverwebsite/) · [Hashnode](https://deliverui.hashnode.dev) · [Bluesky](https://bsky.app/profile/deliverwebsite.bsky.social) · [CodePen](https://codepen.io/deliverwebsite)
 
 </div>
